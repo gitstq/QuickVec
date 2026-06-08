@@ -1,0 +1,53 @@
+{
+  "name": "quickvec",
+  "version": "1.0.0",
+  "description": "⚡ QuickVec - Lightweight High-Performance Vector Similarity Search Engine. Zero dependencies, pure TypeScript implementation with HTTP API server.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "quickvec": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "ts-node src/cli.ts",
+    "test": "jest --config jest.config.js",
+    "lint": "eslint src/**/*.ts",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "vector-search",
+    "similarity-search",
+    "embedding",
+    "nearest-neighbor",
+    "ann",
+    "cosine-similarity",
+    "vector-engine",
+    "search-engine",
+    "machine-learning",
+    "ai",
+    "typescript"
+  ],
+  "author": "gitstq",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gitstq/QuickVec.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gitstq/QuickVec/issues"
+  },
+  "homepage": "https://github.com/gitstq/QuickVec#readme"
+}
